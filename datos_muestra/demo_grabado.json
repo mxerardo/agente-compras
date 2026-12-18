@@ -1,0 +1,230 @@
+{
+  "grabado": "2026-12-18T22:18:47+00:00",
+  "cotizaciones": {
+    "cotizacion_alfa.pdf": {
+      "proveedor": "Distribuidora Solar Alfa (ficticia)",
+      "moneda": "USD",
+      "fecha_emision": "2026-12-14",
+      "vigencia": "2026-12-29",
+      "incluye_iva": false,
+      "incluye_flete": false,
+      "flete": 1150.0,
+      "entrega_dias": 28,
+      "garantia_producto_anios": 12.0,
+      "garantia_desempeno_anios": 25.0,
+      "condiciones_pago": "50% de anticipo, 50% contra entrega",
+      "anticipo_pct": 50.0,
+      "incoterm": "FCA Guadalajara",
+      "partidas": [
+        {
+          "tipo": "modulo",
+          "marca": "Longi",
+          "modelo": "LR5-72HPH-550M",
+          "descripcion": "Módulo fotovoltaico monocristalino 550 W",
+          "cantidad": 456.0,
+          "precio_unitario": 78.0,
+          "subtotal": 35568.0,
+          "watts_unitario": 550.0
+        },
+        {
+          "tipo": "inversor",
+          "marca": "Huawei",
+          "modelo": "SUN2000-50KTL-M3",
+          "descripcion": "Inversor trifásico 50 kW",
+          "cantidad": 4.0,
+          "precio_unitario": 3350.0,
+          "subtotal": 13400.0,
+          "watts_unitario": null
+        },
+        {
+          "tipo": "estructura",
+          "marca": null,
+          "modelo": null,
+          "descripcion": "Estructura de aluminio para techo plano (lote)",
+          "cantidad": 1.0,
+          "precio_unitario": 12300.0,
+          "subtotal": 12300.0,
+          "watts_unitario": null
+        }
+      ],
+      "total_documento": 62418.0,
+      "citas": [
+        {
+          "campo": "moneda",
+          "cita": "Moneda: dólares americanos (USD)"
+        },
+        {
+          "campo": "vigencia",
+          "cita": "Vigencia: 15 días naturales."
+        },
+        {
+          "campo": "flete",
+          "cita": "Flete a obra (no incluido en precios): USD 1,150.00"
+        },
+        {
+          "campo": "condiciones_pago",
+          "cita": "Pago: 50% de anticipo, 50% contra entrega."
+        },
+        {
+          "campo": "total_documento",
+          "cita": "Total antes de IVA: USD 62,418.00"
+        }
+      ],
+      "campos_dudosos": []
+    },
+    "cotizacion_bajio_escaneada.pdf": {
+      "proveedor": "Energía Bajío Mayoreo (ficticia)",
+      "moneda": "MXN",
+      "fecha_emision": "2026-12-17",
+      "vigencia": "2027-01-17",
+      "incluye_iva": true,
+      "incluye_flete": true,
+      "flete": null,
+      "entrega_dias": 0,
+      "garantia_producto_anios": 15.0,
+      "garantia_desempeno_anios": 25.0,
+      "condiciones_pago": "30% de anticipo, 70% a 30 días",
+      "anticipo_pct": 30.0,
+      "incoterm": "DAP León",
+      "partidas": [
+        {
+          "tipo": "modulo",
+          "marca": "Longi",
+          "modelo": "LR5-72HPH-550M",
+          "descripcion": "Módulo fotovoltaico monocristalino 550 W",
+          "cantidad": 456.0,
+          "precio_unitario": 1810.0,
+          "subtotal": 825360.0,
+          "watts_unitario": 550.0
+        },
+        {
+          "tipo": "inversor",
+          "marca": "Huawei",
+          "modelo": "SUN2000-50KTL-M3",
+          "descripcion": "Inversor trifásico 50 kW",
+          "cantidad": 4.0,
+          "precio_unitario": 77952.0,
+          "subtotal": 311808.0,
+          "watts_unitario": null
+        },
+        {
+          "tipo": "estructura",
+          "marca": null,
+          "modelo": null,
+          "descripcion": "Estructura de aluminio para techo plano (lote)",
+          "cantidad": 1.0,
+          "precio_unitario": 295800.0,
+          "subtotal": 295800.0,
+          "watts_unitario": null
+        }
+      ],
+      "total_documento": 1432968.0,
+      "citas": [
+        {
+          "campo": "moneda",
+          "cita": "MONEDA NACIONAL (MXN)"
+        },
+        {
+          "campo": "vigencia",
+          "cita": "Vigencia: hasta el 17/01/2027."
+        },
+        {
+          "campo": "flete",
+          "cita": "Flete incluido (DAP León)."
+        },
+        {
+          "campo": "condiciones_pago",
+          "cita": "Condiciones de pago: 30% de anticipo, 70% a 30 días."
+        },
+        {
+          "campo": "total_documento",
+          "cita": "TOTAL CON IVA: $ 1,432,968.00 MXN"
+        }
+      ],
+      "campos_dudosos": []
+    },
+    "cotizacion_centro.pdf": {
+      "proveedor": "Fotovoltaica Centro (ficticia)",
+      "moneda": "MXN",
+      "fecha_emision": "2026-11-02",
+      "vigencia": "2026-12-02",
+      "incluye_iva": false,
+      "incluye_flete": true,
+      "flete": null,
+      "entrega_dias": 14,
+      "garantia_producto_anios": 10.0,
+      "garantia_desempeno_anios": 25.0,
+      "condiciones_pago": "Anticipo del 60% y 40% contra entrega.",
+      "anticipo_pct": 60.0,
+      "incoterm": "DAP León",
+      "partidas": [
+        {
+          "tipo": "modulo",
+          "marca": "Longi",
+          "modelo": "LR5-72HPH-550M",
+          "descripcion": "Módulo fotovoltaico monocristalino 550 W",
+          "cantidad": 456.0,
+          "precio_unitario": 1350.0,
+          "subtotal": 615600.0,
+          "watts_unitario": 550.0
+        },
+        {
+          "tipo": "inversor",
+          "marca": "SMA",
+          "modelo": "STP 50-40",
+          "descripcion": "Inversor Sunny Tripower CORE1 50 kW",
+          "cantidad": 4.0,
+          "precio_unitario": 56500.0,
+          "subtotal": 226000.0,
+          "watts_unitario": null
+        },
+        {
+          "tipo": "estructura",
+          "marca": null,
+          "modelo": null,
+          "descripcion": "Estructura de aluminio para techo plano (lote)",
+          "cantidad": 1.0,
+          "precio_unitario": 236000.0,
+          "subtotal": 236000.0,
+          "watts_unitario": null
+        }
+      ],
+      "total_documento": 1077600.0,
+      "citas": [
+        {
+          "campo": "moneda",
+          "cita": "el siguiente presupuesto en pesos (MXN)"
+        },
+        {
+          "campo": "vigencia",
+          "cita": "Precios sostenidos hasta el 2 de diciembre de 2026."
+        },
+        {
+          "campo": "flete",
+          "cita": "Flete incluido, entregado en obra (DAP León)."
+        },
+        {
+          "campo": "condiciones_pago",
+          "cita": "Anticipo del 60% y 40% contra entrega."
+        },
+        {
+          "campo": "total_documento",
+          "cita": "IMPORTE TOTAL: $ 1,077,600.00 MXN más IVA"
+        }
+      ],
+      "campos_dudosos": []
+    }
+  },
+  "metricas": {
+    "segundos": 7.03,
+    "segundos_por_documento": {
+      "cotizacion_alfa.pdf": 2.01,
+      "cotizacion_bajio_escaneada.pdf": 3.17,
+      "cotizacion_centro.pdf": 1.85
+    },
+    "tokens_entrada": 6523,
+    "tokens_salida": 2291,
+    "costo_usd": 0.001939,
+    "modelo": "deepseek-flash"
+  }
+}
