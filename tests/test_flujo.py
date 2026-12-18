@@ -16,7 +16,7 @@ def pdf(nombre):
 
 
 def test_pdf_de_muestra_texto_e_imagen():
-    assert "USD" in leer_pdf(pdf(ALFA)[1]).texto
+    assert "USD 1,150.00" in leer_pdf(pdf(ALFA)[1]).texto  # sin letras de la marca de agua
     doc = leer_pdf(pdf(BAJIO)[1])
     assert doc.texto is None and doc.imagenes[0].startswith(b"\x89PNG")
 
@@ -69,3 +69,14 @@ def test_fichas_cargadas_tienen_prioridad(tmp_path, fx, fichas):
                     fichas_pdf=[("ficha.pdf", pdf(ALFA)[1])], ruta_bitacora=str(tmp_path / "b.db"))
     assert {a.regla for a in r.cotizaciones[0].alertas if a.nivel == "rojo"} == {"vigencia"}
     assert r.metricas["costo_usd"] == pytest.approx(0.002)
+
+
+def test_campos_dudosos_solo_nombres_de_campo():
+    with pytest.raises(ValueError):
+        CotizacionExtraida(**ESPERADO[ALFA] | {"campos_dudosos": ["se ve una marca de agua"]})
+
+
+def test_recupera_la_aclaracion_del_proveedor():
+    sin = ESPERADO[CENTRO] | {"proveedor": "Fotovoltaica Centro"}
+    obj, _ = extraer(ClienteFalso(sin), leer_pdf(pdf(CENTRO)[1]))
+    assert obj.proveedor == "Fotovoltaica Centro (ficticia)"

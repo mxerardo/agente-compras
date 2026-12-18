@@ -24,7 +24,7 @@ total = aciertos = 0
 for nombre, c in cots.items():
     obtenido = c.model_dump()
     for campo, valor in esperado[nombre].items():
-        if campo in ("citas", "campos_dudosos", "partidas", "proveedor", "condiciones_pago"):
+        if campo in ("citas", "campos_dudosos", "partidas", "condiciones_pago"):
             continue
         total += 1
         if obtenido[campo] == valor:

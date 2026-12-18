@@ -9,6 +9,11 @@ MAX_BYTES = 5 * 1024 * 1024
 MAX_PAGINAS = 10
 
 
+def _sin_giro(objeto) -> bool:
+    """Descarta letras giradas (marcas de agua y sellos en diagonal) que se mezclan con el texto."""
+    return objeto.get("object_type") != "char" or abs(objeto["matrix"][1]) < 0.01
+
+
 class ErrorLectura(Exception):
     pass
 
@@ -27,7 +32,7 @@ def leer_pdf(datos: bytes) -> Documento:
         with pdfplumber.open(io.BytesIO(datos)) as pdf:
             if len(pdf.pages) > MAX_PAGINAS:
                 raise ErrorLectura(f"Tiene más de {MAX_PAGINAS} páginas")
-            textos = [(p.extract_text() or "").strip() for p in pdf.pages]
+            textos = [(p.filter(_sin_giro).extract_text() or "").strip() for p in pdf.pages]
         if textos and all(len(t) >= 50 for t in textos):
             return Documento("\n\n".join(textos), [], len(textos))
         imagenes = []

@@ -25,6 +25,12 @@ class Cita(Estricto):
     cita: str = Field(description="Fragmento textual del documento de donde salió el dato")
 
 
+CampoDudoso = Literal[
+    "proveedor", "moneda", "fecha_emision", "vigencia", "incluye_iva", "incluye_flete", "flete",
+    "entrega_dias", "garantia_producto_anios", "garantia_desempeno_anios", "condiciones_pago",
+    "anticipo_pct", "incoterm", "partidas", "total_documento"]
+
+
 class CotizacionExtraida(Estricto):
     proveedor: str
     moneda: Literal["USD", "MXN"] | None
@@ -42,7 +48,7 @@ class CotizacionExtraida(Estricto):
     partidas: list[Partida]
     total_documento: float | None = Field(description="Total impreso en el documento")
     citas: list[Cita]
-    campos_dudosos: list[str]
+    campos_dudosos: list[CampoDudoso]
 
 
 class FichaModulo(Estricto):
