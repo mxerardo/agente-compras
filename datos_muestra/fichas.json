@@ -1,0 +1,22 @@
+{
+  "nota": "Valores transcritos de fichas técnicas públicas de los fabricantes, consultadas el 2026-12-18.",
+  "modulos": [
+    {
+      "modelo": "LR5-72HPH-550M", "marca": "Longi", "pmax_w": 550, "voc_v": 49.80, "vmp_v": 41.95,
+      "isc_a": 13.98, "imp_a": 13.12, "coef_voc_pct": -0.265, "coef_pmax_pct": -0.340,
+      "fuente": "https://static.longi.com/Hi_MO_5m_LR_5_72_HPH_540_560_M_35_35_and_15_G2_V16_b8597c604e.pdf"
+    }
+  ],
+  "inversores": [
+    {
+      "modelo": "SUN2000-50KTL-M3", "marca": "Huawei", "kw_ac": 50, "vdc_max_v": 1100, "mppt_min_v": 200,
+      "i_max_mppt_a": 30, "isc_max_mppt_a": 40, "n_mppt": 4,
+      "fuente": "https://unitrade.do/wp-content/uploads/2024/12/02-SUN2000-50KTL-M3.pdf"
+    },
+    {
+      "modelo": "STP 50-40", "marca": "SMA", "kw_ac": 50, "vdc_max_v": 1000, "mppt_min_v": 500,
+      "i_max_mppt_a": 20, "isc_max_mppt_a": 30, "n_mppt": 6,
+      "fuente": "https://www.enerklima.it/wp-content/uploads/2020/02/SMA-STP50-40-DIT1904-V21web.pdf"
+    }
+  ]
+}
