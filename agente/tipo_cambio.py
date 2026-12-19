@@ -18,7 +18,9 @@ def obtener_fix(fecha: date, token: str | None) -> TipoCambio:
         raise SinTipoCambio("No hay token de Banxico configurado")
     try:
         r = requests.get(URL.format(fecha - timedelta(days=10), fecha),
-                         headers={"Bmx-Token": token, "Accept": "application/json"}, timeout=10)
+                         headers={"Bmx-Token": token.strip(), "Accept": "application/json"}, timeout=10)
+        if r.status_code == 400:
+            raise SinTipoCambio("Banxico rechazó el token")
         r.raise_for_status()
         datos = r.json()["bmx"]["series"][0].get("datos", [])
     except (requests.RequestException, ValueError, KeyError, IndexError) as e:

@@ -62,6 +62,8 @@ def test_csv_neutraliza_formulas(cotizaciones, fx):
 
 
 class Respuesta:
+    status_code = 200
+
     def __init__(self, datos):
         self.datos = datos
 
@@ -82,3 +84,11 @@ def test_fix_salta_dias_sin_dato(monkeypatch):
 def test_fix_sin_token():
     with pytest.raises(SinTipoCambio):
         obtener_fix(date(2026, 12, 18), None)
+
+
+def test_fix_token_rechazado(monkeypatch):
+    mala = Respuesta([])
+    mala.status_code = 400
+    monkeypatch.setattr("requests.get", lambda *a, **k: mala)
+    with pytest.raises(SinTipoCambio, match="rechazó el token"):
+        obtener_fix(date(2026, 12, 18), "x")
