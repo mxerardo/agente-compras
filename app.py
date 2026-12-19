@@ -101,8 +101,7 @@ if modo == "Demo":
     cots, errores, metricas, origen = cargar_demo()
     st.caption(origen)
 else:
-    st.info("Cada PDF se envía a DeepSeek. "
-            "No subas documentos confidenciales ni con datos personales.")
+    st.info("Precaución, cada PDF se envía a DeepSeek. ")
     clave = st.text_input("Contraseña para usar API", type="password")
     esperada = secreto("APP_PASSWORD")
     subidos = st.file_uploader(f"Cotizaciones en PDF (máx. {MAX_ARCHIVOS}, "
