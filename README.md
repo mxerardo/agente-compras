@@ -6,6 +6,8 @@ compatibilidad eléctrica panel–inversor y recomienda a quién comprar, dejand
 > **Todos los proveedores, precios y condiciones son ficticios.** La revisión eléctrica es
 > preliminar y no sustituye el diseño de un ingeniero.
 
+**App publicada:** <https://agente-compras-jny9uhfzzp8jkuzwn9hurk.streamlit.app/>
+
 ## Cómo funciona
 
 ```
